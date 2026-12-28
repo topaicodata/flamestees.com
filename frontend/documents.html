@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>B I S Nepal | Business documents</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/documents.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <a class="brand" href="/operations">B I S <span>/ Operations</span></a>
+      <div class="tools">
+        <a href="/operations">Back to Operations</a>
+        <a id="documentsHome" href="/documents.html" hidden>All documents</a>
+        <button id="print" type="button" hidden>Print / Save as PDF</button>
+      </div>
+    </header>
+    <main>
+      <div id="status" role="status" aria-live="polite">Checking session…</div>
+      <section id="centre" class="centre" hidden>
+        <div>
+          <h1>Business documents</h1>
+          <p class="muted">
+            Print a current record copy. Draft invoices are not tax invoices.
+          </p>
+          <div class="panel">
+            <div id="salesDocuments">
+              <h2>Choose a sales record</h2>
+              <label for="order">Quotation / sales order</label>
+              <select id="order">
+                <option value="">Select an order</option>
+              </select>
+              <div id="options" class="options" aria-live="polite"></div>
+            </div>
+            <div id="purchaseDocuments">
+              <h2>Choose a purchase record</h2>
+              <label for="purchase">Purchase order</label>
+              <select id="purchase">
+                <option value="">Select a purchase</option>
+              </select>
+              <div
+                id="purchaseOptions"
+                class="options"
+                aria-live="polite"
+              ></div>
+            </div>
+          </div>
+        </div>
+        <section class="panel profile" id="profilePanel">
+          <h2>Company profile</h2>
+          <p class="muted">
+            These details appear on newly generated documents. Only owners can
+            edit them.
+          </p>
+          <form id="profile">
+            <label for="companyName">Business name</label>
+            <input id="companyName" name="name" required maxlength="120" />
+            <label for="address">Address</label>
+            <textarea
+              id="address"
+              name="address"
+              rows="3"
+              maxlength="250"
+            ></textarea>
+            <label for="email">Business email</label>
+            <input id="email" name="email" type="email" maxlength="254" />
+            <label for="phone">Business phone</label>
+            <input id="phone" name="phone" type="tel" maxlength="40" />
+            <label for="logoMode">Document logo</label>
+            <select id="logoMode" name="logoMode">
+              <option value="wordmark">Business name (text)</option>
+              <option value="local">Local company-logo.webp</option>
+            </select>
+            <p class="hint">
+              To use your logo, place it in
+              <code>frontend/images/company-logo.webp</code>. If unavailable,
+              the business name is printed instead.
+            </p>
+            <button id="saveProfile" type="submit">Save company profile</button>
+            <p id="profileStatus" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </section>
+      <article id="paper" class="paper" hidden></article>
+    </main>
+    <script type="module" src="/js/documents.js"></script>
+  </body>
+</html>

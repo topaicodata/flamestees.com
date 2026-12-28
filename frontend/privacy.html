@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy | B I S Nepal</title>
+    <meta
+      name="description"
+      content="How the B I S Nepal demo handles inquiry information."
+    />
+    <meta name="theme-color" content="#13131a" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/stylesheet.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <div class="preview-bar" id="previewBar">
+      DEMO · Explore the concept — no orders or bookings are accepted.
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="B I S Nepal home"
+          >B<span>I</span>S</a
+        >
+        <button
+          class="icon-button menu-button"
+          id="menuButton"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Open menu"
+        >
+          ☰
+        </button>
+        <nav id="siteNav" class="site-nav" aria-label="Main navigation">
+          <a href="/beyond.html">Beyond</a><a href="/identity.html">Identity</a
+          ><a href="/stories.html">Stories</a><a href="/shop.html">Shop</a
+          ><a href="/about.html">About</a
+          ><a class="mobile-contact" href="/contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a
+            class="icon-button search-link"
+            href="/shop.html#catalogue"
+            aria-label="Search products"
+            >⌕</a
+          ><button
+            class="bag-button"
+            id="bagButton"
+            aria-label="Open inquiry bag"
+          >
+            Bag <span id="bagCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-intro wrap">
+        <p class="eyebrow olive">Privacy</p>
+        <h1>Inquiry information.</h1>
+      </section>
+      <section class="section wrap readable">
+        <h2>What is collected</h2>
+        <p>
+          The inquiry form asks for your name, email address, optional phone
+          number, topic, message and selected products. When enabled it stores
+          this information in the B I S MongoDB database.
+        </p>
+        <h2>Why it is collected</h2>
+        <p>
+          It is intended for responding to inquiries and evaluating product
+          interest. Your information is not needed to browse the catalogue. A
+          local browser inquiry bag stores non-personal product selections until
+          removed.
+        </p>
+        <h2>Demonstration</h2>
+        <p>
+          This website starts in demo mode. Please use fictitious details in
+          demonstrations, and do not submit sensitive documents or payment
+          details. If the database is not configured, inquiries cannot be
+          submitted.
+        </p>
+        <h2>Manage your inquiry</h2>
+        <p>
+          Contact the site owner through the agreed business contact channel to
+          request access to or deletion of your inquiry. A reviewed contact
+          channel, retention policy and applicable privacy requirements are
+          needed before live launch.
+        </p>
+        <a class="button outline" href="/contact.html">Contact</a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid wrap">
+        <div>
+          <a class="brand brand-footer" href="/" aria-label="B I S Nepal home"
+            >B<span>I</span>S</a
+          >
+          <p>Beyond. Identity. Stories.<br />For life outside.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="/beyond.html">Beyond</a><a href="/identity.html">Identity</a
+          ><a href="/stories.html">Stories</a>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <a href="/contact.html">Contact & inquiries</a
+          ><a href="/about.html">About B I S</a
+          ><a href="/privacy.html">Privacy</a>
+        </div>
+      </div>
+      <div class="footer-bottom wrap">
+        <span>© B I S Nepal</span><span>Designed around the outdoor life.</span>
+      </div>
+    </footer>
+    <dialog class="bag-dialog" id="bagDialog">
+      <div class="bag-heading">
+        <h2>Your inquiry bag</h2>
+        <button
+          type="button"
+          id="closeBag"
+          class="icon-button"
+          aria-label="Close bag"
+        >
+          ×
+        </button>
+      </div>
+      <div id="bagItems" class="bag-items"></div>
+      <p class="muted small">
+        Selections are requests for information only. No order, payment or
+        reservation is made.
+      </p>
+      <a class="button primary wide" href="/contact.html?topic=clothing&bag=1"
+        >Send an inquiry</a
+      >
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

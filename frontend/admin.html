@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>B I S / Website Admin</title>
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/operations.css" />
+    <link rel="stylesheet" href="/css/cms-admin.css" />
+  </head>
+  <body>
+    <main id="adminMain">
+      <section id="adminGate" class="login-gate">
+        <form id="adminLogin" class="login-card">
+          <a href="/" class="wordmark">B I S <span>/ Website Admin</span></a>
+          <h1>Website administration</h1>
+          <p>Owner sign in. Staff members sign in through Operations.</p>
+          <label
+            >Owner key<input
+              id="adminKey"
+              name="key"
+              type="password"
+              autocomplete="current-password"
+              maxlength="256"
+              required
+          /></label>
+          <button type="submit" class="primary">Sign in</button>
+          <p id="adminStatus" role="status">Checking session…</p>
+          <a href="/operations">Operations</a><a href="/">Public website</a>
+        </form>
+      </section>
+      <div id="adminContent" class="application" hidden>
+        <aside class="sidebar">
+          <a href="/admin" class="wordmark"
+            >B I S <span>/ Website Admin</span></a
+          >
+          <p class="sidebar-label">WEBSITE MANAGEMENT</p>
+          <nav id="cmsNav" aria-label="Website management modules"></nav>
+          <div class="sidebar-foot">
+            <a href="/operations">Operations</a
+            ><a href="/" target="_blank" rel="noopener">Public website</a
+            ><button type="button" id="adminLogout">Sign out</button>
+          </div>
+        </aside>
+        <section class="workspace cms-workspace">
+          <header class="topbar">
+            <div>
+              <h1 id="cmsTitle">Dashboard</h1>
+              <p id="cmsSubtitle"></p>
+            </div>
+            <div class="top-actions">
+              <span class="tag" id="cmsRole"></span
+              ><button type="button" id="adminRefresh">Refresh</button>
+            </div>
+          </header>
+          <p class="notice" id="cmsMode" hidden></p>
+          <p id="cmsStatus" role="status" aria-live="polite"></p>
+          <section id="cmsContent"></section>
+        </section>
+      </div>
+    </main>
+    <dialog id="cmsEditor">
+      <form id="cmsEditorForm">
+        <div class="dialog-head">
+          <h2 id="cmsDialogTitle"></h2>
+          <button type="button" id="cmsClose" aria-label="Close">×</button>
+        </div>
+        <div id="cmsFields"></div>
+        <p id="cmsDialogError" role="alert"></p>
+        <footer>
+          <button type="button" id="cmsCancel">Cancel</button
+          ><button type="submit" id="cmsSave" class="primary">Save</button>
+        </footer>
+      </form>
+    </dialog>
+    <script type="module" src="/js/admin.js"></script>
+  </body>
+</html>

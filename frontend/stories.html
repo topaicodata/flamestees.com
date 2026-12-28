@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stories | B I S Nepal</title>
+    <meta
+      name="description"
+      content="Photography portfolio direction and outdoor experiences from Nepal."
+    />
+    <meta name="theme-color" content="#13131a" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/stylesheet.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <div class="preview-bar" id="previewBar">
+      DEMO · Explore the concept — no orders or bookings are accepted.
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="B I S Nepal home"
+          >B<span>I</span>S</a
+        >
+        <button
+          class="icon-button menu-button"
+          id="menuButton"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Open menu"
+        >
+          ☰
+        </button>
+        <nav id="siteNav" class="site-nav" aria-label="Main navigation">
+          <a href="/beyond.html">Beyond</a><a href="/identity.html">Identity</a
+          ><a href="/stories.html" aria-current="page">Stories</a
+          ><a href="/shop.html">Shop</a><a href="/about.html">About</a
+          ><a class="mobile-contact" href="/contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a
+            class="icon-button search-link"
+            href="/shop.html#catalogue"
+            aria-label="Search products"
+            >⌕</a
+          ><button
+            class="bag-button"
+            id="bagButton"
+            aria-label="Open inquiry bag"
+          >
+            Bag <span id="bagCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="subhero">
+        <img
+          src="/images/stories.webp"
+          alt="Stories illustrative outdoor photograph"
+          class="hero-photo"
+          loading="eager"
+          decoding="async"
+        />
+        <div class="subhero-content wrap">
+          <p class="eyebrow">Stories</p>
+          <h1>Every trail has a story.</h1>
+          <p>
+            Photography, landscapes and the human moments that make a journey
+            memorable.
+          </p>
+          <a class="button primary" href="/contact.html?topic=photography"
+            >Discuss a photography project</a
+          >
+        </div>
+      </section>
+      <section class="section wrap">
+        <div class="section-intro">
+          <h2>A visual journal.</h2>
+          <p>
+            These are illustrative editorial themes. Authentic photography and
+            personal field stories will replace the generated concept imagery
+            before public launch.
+          </p>
+        </div>
+        <div class="two-grid">
+          <article class="editorial-card">
+            <img
+              data-cms-image="high-trails"
+              src="/images/hero.webp"
+              alt="Illustrative high mountain trail"
+              class=""
+              loading="lazy"
+              decoding="async"
+            />
+            <div>
+              <h3>High trails</h3>
+              <p>Mountain landscapes, quiet paths and the rhythm of walking.</p>
+            </div>
+          </article>
+          <article class="editorial-card">
+            <img
+              data-cms-image="roads"
+              src="/images/riding.webp"
+              alt="Illustrative mountain road"
+              class=""
+              loading="lazy"
+              decoding="async"
+            />
+            <div>
+              <h3>Roads less travelled</h3>
+              <p>
+                A visual perspective on touring and exploring Nepal beyond the
+                city.
+              </p>
+            </div>
+          </article>
+          <article class="editorial-card">
+            <img
+              data-cms-image="people"
+              src="/images/beyond.webp"
+              alt="Illustrative hikers on a ridge"
+              class=""
+              loading="lazy"
+              decoding="async"
+            />
+            <div>
+              <h3>People of the trail</h3>
+              <p>Outdoor experiences and the connections made along the way.</p>
+            </div>
+          </article>
+          <article class="editorial-card">
+            <img
+              data-cms-image="lens"
+              src="/images/stories.webp"
+              alt="Illustrative photographer at a viewpoint"
+              class=""
+              loading="lazy"
+              decoding="async"
+            />
+            <div>
+              <h3>Through the lens</h3>
+              <p>
+                Travel, outdoor lifestyle and brand storytelling through
+                photography.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section wrap closing">
+        <div>
+          <h2>Have a story to tell?</h2>
+          <p>Contact B I S about photography and creative collaborations.</p>
+        </div>
+        <a class="button dark" href="/contact.html?topic=photography"
+          >Make an inquiry</a
+        >
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid wrap">
+        <div>
+          <a class="brand brand-footer" href="/" aria-label="B I S Nepal home"
+            >B<span>I</span>S</a
+          >
+          <p>Beyond. Identity. Stories.<br />For life outside.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="/beyond.html">Beyond</a><a href="/identity.html">Identity</a
+          ><a href="/stories.html">Stories</a>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <a href="/contact.html">Contact & inquiries</a
+          ><a href="/about.html">About B I S</a
+          ><a href="/privacy.html">Privacy</a>
+        </div>
+      </div>
+      <div class="footer-bottom wrap">
+        <span>© B I S Nepal</span><span>Designed around the outdoor life.</span>
+      </div>
+    </footer>
+    <dialog class="bag-dialog" id="bagDialog">
+      <div class="bag-heading">
+        <h2>Your inquiry bag</h2>
+        <button
+          type="button"
+          id="closeBag"
+          class="icon-button"
+          aria-label="Close bag"
+        >
+          x
+        </button>
+      </div>
+      <div id="bagItems" class="bag-items"></div>
+      <p class="muted small">
+        Selections are requests for information only. No order, payment or
+        reservation is made.
+      </p>
+      <a class="button primary wide" href="/contact.html?topic=clothing&bag=1"
+        >Send an inquiry</a
+      >
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

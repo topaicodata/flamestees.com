@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | B I S Nepal</title>
+    <meta
+      name="description"
+      content="Send non-binding product, travel, photography or partnership inquiries to B I S Nepal."
+    />
+    <meta name="theme-color" content="#13131a" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/stylesheet.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <div class="preview-bar" id="previewBar">
+      DEMO · Explore the concept — no orders or bookings are accepted.
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="B I S Nepal home"
+          >B<span>I</span>S</a
+        >
+        <button
+          class="icon-button menu-button"
+          id="menuButton"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Open menu"
+        >
+          ☰
+        </button>
+        <nav id="siteNav" class="site-nav" aria-label="Main navigation">
+          <a href="/beyond.html">Beyond</a><a href="/identity.html">Identity</a
+          ><a href="/stories.html">Stories</a><a href="/shop.html">Shop</a
+          ><a href="/about.html">About</a
+          ><a class="mobile-contact" href="/contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a
+            class="icon-button search-link"
+            href="/shop.html#catalogue"
+            aria-label="Search products"
+            >⌕</a
+          ><button
+            class="bag-button"
+            id="bagButton"
+            aria-label="Open inquiry bag"
+          >
+            Bag <span id="bagCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-intro wrap">
+        <p class="eyebrow olive">Connect</p>
+        <h1>Let's talk.</h1>
+        <p>
+          Tell us what interests you. This form creates an inquiry, not an
+          order, payment, reservation or travel booking.
+        </p>
+      </section>
+      <figure
+        class="cms-page-photo wrap"
+        data-cms-photo-slot="cover"
+        hidden
+      ></figure>
+      <section class="section wrap compact">
+        <div class="contact-layout">
+          <aside class="contact-aside">
+            <h2>Your inquiry.</h2>
+            <p>
+              Clothing, travel ideas, photography or a collaboration — choose
+              the appropriate topic and tell us what you need.
+            </p>
+            <div id="includedItems"></div>
+            <p class="muted small">
+              No payment information is requested. Please don't include
+              sensitive documents or details.
+            </p>
+          </aside>
+          <form id="inquiryForm" class="form-panel">
+            <div id="formNotice" class="notice" role="status">
+              Checking inquiry availability…
+            </div>
+            <div class="form-grid">
+              <div>
+                <label for="name">Name *</label
+                ><input
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                  maxlength="100"
+                />
+              </div>
+              <div>
+                <label for="email">Email *</label
+                ><input
+                  type="email"
+                  name="email"
+                  id="email"
+                  autocomplete="email"
+                  required
+                  maxlength="254"
+                />
+              </div>
+              <div>
+                <label for="phone">Phone (optional)</label
+                ><input
+                  type="tel"
+                  name="phone"
+                  id="phone"
+                  autocomplete="tel"
+                  maxlength="40"
+                />
+              </div>
+              <div>
+                <label for="topic">Inquiry topic *</label
+                ><select id="topic" name="topic" required>
+                  <option value="clothing">
+                    Clothing & product availability
+                  </option>
+                  <option value="travel">Travel & adventure</option>
+                  <option value="photography">Photography & stories</option>
+                  <option value="partnership">Partnership</option>
+                  <option value="general">General question</option>
+                </select>
+              </div>
+            </div>
+            <label for="message">Message *</label
+            ><textarea
+              id="message"
+              name="message"
+              rows="6"
+              maxlength="1500"
+              required
+              placeholder="Tell us what you are interested in…"
+            ></textarea>
+            <div class="trap" aria-hidden="true">
+              <label for="website">Leave this empty</label
+              ><input
+                name="website"
+                id="website"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+            <label class="checkbox-line"
+              ><input name="consent" type="checkbox" required /><span
+                >I agree that B I S may use these details to respond to this
+                inquiry. Read the
+                <a href="/privacy.html">privacy notice</a>.</span
+              ></label
+            ><button
+              id="sendInquiry"
+              class="button dark"
+              type="submit"
+              disabled
+            >
+              Send inquiry
+            </button>
+            <p id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <figure
+        class="cms-page-photo wrap cms-page-photo-bottom"
+        data-cms-photo-slot="bottom"
+        hidden
+      ></figure>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid wrap">
+        <div>
+          <a class="brand brand-footer" href="/" aria-label="B I S Nepal home"
+            >B<span>I</span>S</a
+          >
+          <p>Beyond. Identity. Stories.<br />For life outside.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="/beyond.html">Beyond</a><a href="/identity.html">Identity</a
+          ><a href="/stories.html">Stories</a>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <a href="/contact.html">Contact & inquiries</a
+          ><a href="/about.html">About B I S</a
+          ><a href="/privacy.html">Privacy</a>
+        </div>
+      </div>
+      <div class="footer-bottom wrap">
+        <span>© B I S Nepal</span><span>Designed around the outdoor life.</span>
+      </div>
+    </footer>
+    <dialog class="bag-dialog" id="bagDialog">
+      <div class="bag-heading">
+        <h2>Your inquiry bag</h2>
+        <button
+          type="button"
+          id="closeBag"
+          class="icon-button"
+          aria-label="Close bag"
+        >
+          ×
+        </button>
+      </div>
+      <div id="bagItems" class="bag-items"></div>
+      <p class="muted small">
+        Selections are requests for information only. No order, payment or
+        reservation is made.
+      </p>
+      <a class="button primary wide" href="/contact.html?topic=clothing&bag=1"
+        >Send an inquiry</a
+      >
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/contact.js"></script>
+  </body>
+</html>

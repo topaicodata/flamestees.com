@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found | B I S Nepal</title>
+    <meta name="description" content="The requested page could not be found." />
+    <meta name="theme-color" content="#13131a" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/stylesheet.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <div class="preview-bar" id="previewBar">
+      DEMO · Explore the concept — no orders or bookings are accepted.
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="B I S Nepal home"
+          >B<span>I</span>S</a
+        >
+        <button
+          class="icon-button menu-button"
+          id="menuButton"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Open menu"
+        >
+          ☰
+        </button>
+        <nav id="siteNav" class="site-nav" aria-label="Main navigation">
+          <a href="/beyond.html">Beyond</a><a href="/identity.html">Identity</a
+          ><a href="/stories.html">Stories</a><a href="/shop.html">Shop</a
+          ><a href="/about.html">About</a
+          ><a class="mobile-contact" href="/contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a
+            class="icon-button search-link"
+            href="/shop.html#catalogue"
+            aria-label="Search products"
+            >⌕</a
+          ><button
+            class="bag-button"
+            id="bagButton"
+            aria-label="Open inquiry bag"
+          >
+            Bag <span id="bagCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-intro wrap">
+        <h1>Off the trail.</h1>
+        <p>This page could not be found.</p>
+        <a class="button dark" href="/">Back home</a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid wrap">
+        <div>
+          <a class="brand brand-footer" href="/" aria-label="B I S Nepal home"
+            >B<span>I</span>S</a
+          >
+          <p>Beyond. Identity. Stories.<br />For life outside.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="/beyond.html">Beyond</a><a href="/identity.html">Identity</a
+          ><a href="/stories.html">Stories</a>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <a href="/contact.html">Contact & inquiries</a
+          ><a href="/about.html">About B I S</a
+          ><a href="/privacy.html">Privacy</a>
+        </div>
+      </div>
+      <div class="footer-bottom wrap">
+        <span>© B I S Nepal</span><span>Designed around the outdoor life.</span>
+      </div>
+    </footer>
+    <dialog class="bag-dialog" id="bagDialog">
+      <div class="bag-heading">
+        <h2>Your inquiry bag</h2>
+        <button
+          type="button"
+          id="closeBag"
+          class="icon-button"
+          aria-label="Close bag"
+        >
+          ×
+        </button>
+      </div>
+      <div id="bagItems" class="bag-items"></div>
+      <p class="muted small">
+        Selections are requests for information only. No order, payment or
+        reservation is made.
+      </p>
+      <a class="button primary wide" href="/contact.html?topic=clothing&bag=1"
+        >Send an inquiry</a
+      >
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>B I S / Operations</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/operations.css" />
+  </head>
+  <body>
+    <section id="loginGate" class="login-gate">
+      <form id="loginForm" class="login-card">
+        <a class="wordmark" href="/">B I S <span>/ Operations</span></a>
+        <h1>Operations sign in</h1>
+        <p>
+          Staff: enter your username and password. Owners and legacy production
+          users: leave username blank and enter the access key.
+        </p>
+        <label
+          >Username (staff only)<input
+            name="username"
+            maxlength="40"
+            autocomplete="username"
+        /></label>
+        <label
+          >Password or access key<input
+            name="key"
+            type="password"
+            required
+            maxlength="256"
+            autocomplete="current-password"
+        /></label>
+        <button type="submit" class="primary">Sign in</button>
+        <p id="loginMessage" role="status">Checking session…</p>
+        <a href="/">Back to public store</a>
+      </form>
+    </section>
+    <section id="passwordGate" class="login-gate" hidden>
+      <form id="passwordForm" class="login-card">
+        <a class="wordmark" href="/operations"
+          >B I S <span>/ Operations</span></a
+        >
+        <h1>Change password</h1>
+        <p id="passwordHint"></p>
+        <label
+          >Current password<input
+            name="currentPassword"
+            type="password"
+            required
+            maxlength="128"
+            autocomplete="current-password"
+        /></label>
+        <label
+          >New password<input
+            name="newPassword"
+            type="password"
+            required
+            minlength="12"
+            maxlength="128"
+            autocomplete="new-password"
+        /></label>
+        <label
+          >Confirm password<input
+            name="confirmPassword"
+            type="password"
+            required
+            minlength="12"
+            maxlength="128"
+            autocomplete="new-password"
+        /></label>
+        <button type="submit" class="primary">Change password</button>
+        <button type="button" id="passwordCancel">Back to Operations</button>
+        <button type="button" id="passwordLogout">Sign out</button>
+        <p id="passwordMessage" role="alert"></p>
+      </form>
+    </section>
+    <div id="application" class="application" hidden>
+      <aside class="sidebar">
+        <a href="/operations" class="wordmark"
+          >B I S <span>/ Operations</span></a
+        >
+        <p class="sidebar-label">GARMENT MANAGEMENT</p>
+        <nav id="nav" aria-label="Management modules"></nav>
+        <div class="sidebar-foot">
+          <a id="inquiryLink" href="/admin">Website inquiries</a
+          ><a href="/">Public website</a
+          ><button type="button" id="changePassword" hidden>
+            Change password</button
+          ><button type="button" id="logout" class="logout">Sign out</button>
+        </div>
+      </aside>
+      <main id="main" class="workspace">
+        <header class="topbar">
+          <div>
+            <h1 id="pageTitle">Production overview</h1>
+            <p id="subtitle"></p>
+          </div>
+          <div class="top-actions">
+            <span class="tag" id="role"></span
+            ><button id="refresh" type="button">Refresh</button>
+          </div>
+        </header>
+        <div id="modeBanner" class="notice" hidden></div>
+        <div id="inquiryBanner" class="notice" hidden></div>
+        <div id="status" role="status" aria-live="polite"></div>
+        <section id="content"></section>
+      </main>
+    </div>
+    <dialog id="editor">
+      <form id="editorForm">
+        <div class="dialog-head">
+          <h2 id="dialogTitle"></h2>
+          <button type="button" id="closeDialog" aria-label="Close">×</button>
+        </div>
+        <div id="fields"></div>
+        <p id="dialogError" role="alert"></p>
+        <footer>
+          <button type="button" id="cancelDialog">Cancel</button
+          ><button type="submit" class="primary" id="saveButton">Save</button>
+        </footer>
+      </form>
+    </dialog>
+    <script type="module" src="/js/operations.js"></script>
+  </body>
+</html>

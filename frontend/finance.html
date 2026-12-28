@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>B I S Nepal | Financial reports</title>
+    <link rel="stylesheet" href="/css/documents.css" />
+    <link rel="stylesheet" href="/css/finance.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <a class="brand" href="/operations">B I S <span>/ Operations</span></a>
+      <div class="tools">
+        <a href="/operations">Back to Operations</a>
+        <button id="export" type="button" hidden>Export CSV</button>
+        <button id="print" type="button" hidden>Print / Save PDF</button>
+      </div>
+    </header>
+    <main>
+      <div id="status" role="status" aria-live="polite">Checking session…</div>
+      <section id="controls" hidden>
+        <h1>Financial reports</h1>
+        <form id="filters" class="panel filter-grid">
+          <div>
+            <label for="preset">Period</label
+            ><select id="preset">
+              <option value="month">This month</option>
+              <option value="today">Today</option>
+              <option value="custom">Custom date range</option>
+            </select>
+          </div>
+          <div>
+            <label for="from">From</label
+            ><input
+              type="date"
+              id="from"
+              required
+              min="2000-01-01"
+              max="2100-12-31"
+            />
+          </div>
+          <div>
+            <label for="to">Through</label
+            ><input
+              type="date"
+              id="to"
+              required
+              min="2000-01-01"
+              max="2100-12-31"
+            />
+          </div>
+          <div>
+            <label for="group">Group by</label
+            ><select id="group">
+              <option value="day">Day</option>
+              <option value="month">Month</option>
+            </select>
+          </div>
+          <button id="apply" type="submit">Run report</button>
+        </form>
+      </section>
+      <article id="report" hidden></article>
+    </main>
+    <script type="module" src="/js/finance.js"></script>
+  </body>
+</html>

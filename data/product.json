@@ -1,0 +1,106 @@
+[
+  {
+    "id": "summer-vest-and-shorts",
+    "name": "Summer vest & shorts set",
+    "category": "everyday",
+    "description": "A legacy Flames Tees design being considered for the B I S catalogue. Ask us to confirm available sizes, current stock and price.",
+    "price": null,
+    "status": "confirm",
+    "images": [
+      "/images/products/summer-set.webp",
+      "/images/products/summer-set-grey.webp"
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "featured": true,
+    "imageNote": "Original Flames Tees product images; current stock not confirmed."
+  },
+  {
+    "id": "nepal-print-tee",
+    "name": "Nepal printed tee",
+    "category": "everyday",
+    "description": "A design from the former Flames Tees catalogue. Register an inquiry to confirm whether it is currently available.",
+    "price": null,
+    "status": "confirm",
+    "images": ["/images/products/nepal-tee.webp"],
+    "sizes": ["S", "M", "L", "XL"],
+    "featured": true,
+    "imageNote": "Original Flames Tees product image; current stock not confirmed."
+  },
+  {
+    "id": "ladies-sports-jacket",
+    "name": "Ladies sports jacket",
+    "category": "fitness",
+    "description": "A legacy activewear design with several colour examples. Confirm actual sizes, colours and price before purchase.",
+    "price": null,
+    "status": "confirm",
+    "images": [
+      "/images/products/jacket-contrast.webp",
+      "/images/products/jacket-black.webp",
+      "/images/products/jacket-pink.webp",
+      "/images/products/jacket-back.webp"
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "featured": false,
+    "imageNote": "Original Flames Tees gallery; current stock not confirmed."
+  },
+  {
+    "id": "active-shorts",
+    "name": "Active shorts",
+    "category": "fitness",
+    "description": "Legacy sportswear from the original catalogue, presented for availability inquiries.",
+    "price": null,
+    "status": "confirm",
+    "images": ["/images/products/shorts.webp"],
+    "sizes": ["S", "M", "L", "XL"],
+    "featured": false,
+    "imageNote": "Original Flames Tees product image; current stock not confirmed."
+  },
+  {
+    "id": "active-tee",
+    "name": "Active tee",
+    "category": "fitness",
+    "description": "A previous Flames Tees activewear design. Size, colour and price are subject to confirmation.",
+    "price": null,
+    "status": "confirm",
+    "images": ["/images/products/active-tee.webp"],
+    "sizes": ["S", "M", "L", "XL"],
+    "featured": false,
+    "imageNote": "Original Flames Tees product image; current stock not confirmed."
+  },
+  {
+    "id": "trail-jacket",
+    "name": "Trail jacket",
+    "category": "trekking",
+    "description": "An outdoor jacket collection concept. Share your preferred size and interest to help us assess demand. Specifications and pricing have not been finalised.",
+    "price": null,
+    "status": "concept",
+    "images": ["/images/identity.webp"],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "featured": true,
+    "imageNote": "AI-generated concept photograph, not an actual product."
+  },
+  {
+    "id": "utility-trousers",
+    "name": "Utility trousers",
+    "category": "tactical",
+    "description": "A tactical-inspired outdoor trouser concept for everyday adventures. Materials, sizing and pricing are not yet confirmed.",
+    "price": null,
+    "status": "concept",
+    "images": ["/images/tactical.webp"],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "featured": true,
+    "imageNote": "AI-generated concept photograph, not an actual product."
+  },
+  {
+    "id": "touring-layer",
+    "name": "Touring layer",
+    "category": "riding",
+    "description": "A proposed casual outdoor layer for touring and everyday wear. It is not certified motorcycle protective equipment. Register your interest.",
+    "price": null,
+    "status": "concept",
+    "images": ["/images/riding.webp"],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "featured": false,
+    "imageNote": "AI-generated concept photograph, not an actual product."
+  }
+]
